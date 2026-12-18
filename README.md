@@ -10,7 +10,7 @@ method, to [WSI-LLaVA](https://github.com/XinhengLyu/WSI-LLaVA) and applied it t
 breast cancer (TCGA-BRCA) report-generation test samples.
 
 Course project for AI in Bioinformatics, Università degli Studi di Modena e Reggio Emilia.
-Full write-up: [report](report/main.pdf), [slides](slides/slides.pdf).
+Full write-up: [report](report/main.pdf), [slides](report/slides.pdf).
 
 ## Method in short
 
@@ -42,6 +42,7 @@ token, to see which words depend on the slide.
 ```
 report/
   main.pdf                  the report
+  slides.pdf                presentation
   fig/                      figures produced by the analysis scripts
   scripts/                  analysis and plotting scripts (make_all_figures.py runs them all)
 code/
@@ -50,7 +51,6 @@ code/
     llava/model/            model files with the attention-blocking forward pass
     tracing_information_flow/   tracing, validation and word-analysis scripts
   cluster_scripts/          SLURM scripts used for the runs, and requirements_clean.txt
-slides/slides.pdf           presentation
 ```
 
 ## Data
